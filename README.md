@@ -107,8 +107,8 @@ This project consolidates RBI banking datasets and uses SQL and Power BI to expl
 
 ## Database Design
 
-- **Database:** `indian_banking_analysis`
-- **Consolidated table:** `Bank_Combined`
+- **Database:** `rbi_dataset`
+- **Consolidated table:** `rbi_bank_datset_2026`
 
 The consolidated table stores bank information, monthly reporting details, digital infrastructure indicators, and credit/debit card transaction information.
 
@@ -130,17 +130,19 @@ The report is organized into three interactive dashboard pages.
 
 **Visualizations**
 - Monthly Transaction Volume Trend – Line Chart
-- Bank-wise Transaction Volume – Bar Chart
-- Bank Group-wise Transaction Value – Column Chart
-- Monthly Transaction Value Analysis – Area / Line Chart
+- Bank-wise Transaction Volume – Line Chart
+- Bank Group-wise Transaction Value – Donut Chart
+- Monthly Transaction Value Analysis – Bar Chart
 
 **Slicers**
 - Month
 - Bank Group
 
 **Example business questions**
-- Which month recorded the highest transaction volume?
-- Which bank contributes the highest transaction value?
+- Which bank group has the highest total transaction volume? 
+-Which bank group contributes the highest transaction value? 
+-Which bank shows the highest transaction value growth? 
+
 
 ### 2. Digital Payment & Infrastructure Analysis
 
@@ -153,19 +155,19 @@ The report is organized into three interactive dashboard pages.
 - Total UPI QR Codes
 
 **Visualizations**
-- ATM Infrastructure Split – Donut Chart
-- Monthly UPI QR Infrastructure Trend – Line Chart
+- Top 10 Banks by ATM Infrastructure  – Stacked Column Chart
+- Monthly Digital QR Infrastructure Trend – Line Chart
 - Top 10 Banks by PoS Terminals – Bar Chart
-- Bank Group-wise Digital Infrastructure – Stacked Column Chart
 
 **Slicers**
 - Month
 - Bank Group
+- Bank Name
 
 **Example business questions**
 - Which bank has the highest ATM infrastructure?
 - Which bank has the highest number of PoS terminals?
-- Which bank group contributes the highest UPI QR infrastructure?
+- Which month recorded the highest increase in UPI QR codes?
 
 ### 3. Card Transaction & Channel Analysis
 
@@ -176,12 +178,11 @@ The report is organized into three interactive dashboard pages.
 - Total Debit Cards
 - Credit Card Transaction Volume
 - Debit Card Transaction Volume
-- Total Card Transaction Value
 
 **Visualizations**
 - Credit vs Debit Transaction Trend – Line Chart
-- Bank-wise Card Transaction Value – Clustered Bar Chart
-- Channel-wise Card Transaction Analysis – Stacked Column Chart
+- Top 10 Banks by Credit Cards  – Clustered Bar Chart
+- Top 10 Banks by Debit Cards  – Stacked Column Chart
 
 **Slicers**
 - Month
@@ -189,9 +190,9 @@ The report is organized into three interactive dashboard pages.
 
 **Example business questions**
 - Which bank has the highest number of credit cards?
+- Which bank has the highest number of debit cards?
 - Which card type contributes the highest transaction volume?
-- Which transaction channel contributes the highest card transaction volume?
-- Which bank records the highest card transaction value?
+
 
 ## Key Performance Indicators
 
@@ -299,6 +300,19 @@ indian-banking-digital-payment-analysis/
 ```
 
 *This is a suggested layout. Add only the folders and files that are included in the repository.*
+
+### Dashboard Screenshots
+## Banking Performance Overview
+<img width="576" height="323" alt="Banking Performance Overview" src="https://github.com/user-attachments/assets/bffeb342-a541-4497-9811-9e84bb370f0e" />
+
+## Digital Payment & Infrastructure Analysis
+<img width="574" height="322" alt="Digital Payment   Infrastructure Analysis" src="https://github.com/user-attachments/assets/24149462-341f-4fee-b15d-c0ac679f58e5" />
+
+## Card Transaction & Channel Analysis
+<img width="574" height="322" alt="Card Transaction   Channel Analysis" src="https://github.com/user-attachments/assets/729607e2-4212-4a13-acdf-23d4eaa25c54" />
+
+
+
 
 ## Final Outcome
 
