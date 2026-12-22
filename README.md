@@ -278,7 +278,6 @@ Recommendations should be made only when supported by the actual dataset and ana
 
 ## Repository Structure
 
-A suggested structure for organizing the project files:
 
 ```text
 indian-banking-digital-payment-analysis/
@@ -299,7 +298,7 @@ indian-banking-digital-payment-analysis/
 └── README.md
 ```
 
-*This is a suggested layout. Add only the folders and files that are included in the repository.*
+
 
 ### Dashboard Screenshots
 ## Banking Performance Overview
