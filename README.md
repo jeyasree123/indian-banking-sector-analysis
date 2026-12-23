@@ -300,7 +300,7 @@ indian-banking-digital-payment-analysis/
 
 
 
-### Dashboard Screenshots
+## Dashboard Screenshots
 ## Banking Performance Overview
 <img width="576" height="323" alt="Banking Performance Overview" src="https://github.com/user-attachments/assets/bffeb342-a541-4497-9811-9e84bb370f0e" />
 
