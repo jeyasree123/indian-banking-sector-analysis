@@ -302,13 +302,15 @@ indian-banking-digital-payment-analysis/
 
 ## Dashboard Screenshots
 ## Banking Performance Overview
-<img width="576" height="323" alt="Banking Performance Overview" src="https://github.com/user-attachments/assets/bffeb342-a541-4497-9811-9e84bb370f0e" />
+<img width="765" height="432" alt="Banking Performance Overview" src="https://github.com/user-attachments/assets/9910c2f2-4676-4f01-af79-30802b2c65d2" />
+
 
 ## Digital Payment & Infrastructure Analysis
-<img width="574" height="322" alt="Digital Payment   Infrastructure Analysis" src="https://github.com/user-attachments/assets/24149462-341f-4fee-b15d-c0ac679f58e5" />
+<img width="766" height="431" alt="Digital Payment   Infrastructure Analysis" src="https://github.com/user-attachments/assets/0210477e-53f4-4aa4-bc51-38300dc7143c" />
+
 
 ## Card Transaction & Channel Analysis
-<img width="574" height="322" alt="Card Transaction   Channel Analysis" src="https://github.com/user-attachments/assets/729607e2-4212-4a13-acdf-23d4eaa25c54" />
+<img width="887" height="499" alt="Card Transaction   Channel Analysis" src="https://github.com/user-attachments/assets/ab433163-646d-4983-91b7-b5485e66e68f" />
 
 
 
