@@ -310,7 +310,7 @@ indian-banking-digital-payment-analysis/
 
 
 ## Card Transaction & Channel Analysis
-<img width="887" height="499" alt="Card Transaction   Channel Analysis" src="https://github.com/user-attachments/assets/ab433163-646d-4983-91b7-b5485e66e68f" />
+<img width="887" height="499" alt="Card Transaction   Channel Analysis" src="https://github.com/user-attachments/assets/09360bce-5366-4841-9bb1-e843937baa52" />
 
 
 
